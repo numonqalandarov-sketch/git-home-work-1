@@ -83,3 +83,45 @@
     max-width: 1200px;
     margin: auto;
 }
+.divcard
+{
+    text-align: center;
+    background-color: #F8F8F8;
+    width: 30%;
+    height: 370px;
+    border-radius: 30px;
+
+}
+.section7
+{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+}
+.divcard p{
+    color: #696871;
+}
+.divcard h1{
+    font-size: 40px;
+}
+.button3{
+    width: 90%;
+    height: 40px;
+    border: none;
+    color: #5454D4;
+    background-color: #FFFFFF;
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 10px;
+}
+.button4{
+    width: 90%;
+    height: 40px;
+    border: none;
+    color: white;
+    background-color: #9F3919;
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 10px;
+}
